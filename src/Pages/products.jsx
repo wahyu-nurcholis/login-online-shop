@@ -8,7 +8,7 @@ import { DarkMode } from "../context/DarkMode";
 
 const ProductsPage = () => {
   const [products, setProducts] = useState([]);
-  const { isDarkMode, setIsDarkMode } = useContext(DarkMode);
+  const { isDarkMode } = useContext(DarkMode);
   useLogin();
 
   // mengambil data dari database
